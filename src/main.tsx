@@ -7,7 +7,7 @@ import App from './App.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <TonConnectUIProvider manifestUrl="https://YOUR-DOMAIN/tonconnect-manifest.json">
+    <TonConnectUIProvider manifestUrl="https://blur-drop.vercel.app/tonconnect-manifest.json">
       <App />
     </TonConnectUIProvider>
   </StrictMode>,
